@@ -42,3 +42,6 @@ mempalace.yaml
 entities.json
 .claude-handoff.local.md
 .claude/.session-receipt.local.json
+
+# Local Serena tool config
+.serena/
