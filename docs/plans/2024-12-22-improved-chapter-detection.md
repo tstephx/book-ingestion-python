@@ -147,7 +147,7 @@ Let's begin with the basics."""
 
 **Step 3: Run test to verify it fails**
 
-Run: `cd /Users/taylorstephens/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection && source venv/bin/activate && pytest tests/processors/test_code_block_detector.py -v`
+Run: `cd ~/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection && source venv/bin/activate && pytest tests/processors/test_code_block_detector.py -v`
 
 Expected: FAIL with "ModuleNotFoundError" or "ImportError"
 
@@ -276,7 +276,7 @@ class CodeBlockDetector:
 
 **Step 5: Run test to verify it passes**
 
-Run: `cd /Users/taylorstephens/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection && source venv/bin/activate && pytest tests/processors/test_code_block_detector.py -v`
+Run: `cd ~/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection && source venv/bin/activate && pytest tests/processors/test_code_block_detector.py -v`
 
 Expected: PASS (all tests green)
 

@@ -17,7 +17,6 @@ changed_files: 2
 
 ## Summary
 - `ALLOWLIST` entries previously matched an allowed line by bare substring containment anywhere in the line — not anchored to the actual JSON key/value shape, so an unrelated line elsewhere in the same file containing the same substring could also be incorrectly allowlisted.
-- Entries are now `"file:regex"` pairs matched via an anchored regex (`^...$`) against the full, whitespace-stripped line, mirroring the shape of `taylor-dev-core`'s canonical `scripts/check-claude-config-portability.rb` (ported the matching approach, not the Ruby itself).
 - Scanned scope (`.claude/**`, `.mcp.json*`, `CLAUDE.md`, lines containing `/Users/`) is unchanged — this is a match-precision fix only, no scope expansion.
 - Allowlist was already empty (its one prior entry moved to untracked `settings.local.json` per `#8`/`#10`), so this is a pure matching-logic change with no live entries to migrate.
 

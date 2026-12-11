@@ -11,8 +11,8 @@ modified: '2026-01-30'
 **Date:** 2025-01-30
 **Status:** Draft
 **Projects:**
-- `/Users/taylorstephens/_Projects/book-ingestion-python`
-- `/Users/taylorstephens/_Projects/book-mcp-server/agentic_pipeline`
+- `~/_Projects/book-ingestion-python`
+- `~/_Projects/book-mcp-server/agentic_pipeline`
 
 ---
 

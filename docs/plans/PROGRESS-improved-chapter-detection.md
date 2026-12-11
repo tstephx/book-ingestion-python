@@ -11,7 +11,7 @@ modified: '2025-12-22'
 ## Status: PAUSED (6 of 8 tasks complete)
 
 **Date:** 2024-12-22
-**Worktree:** `/Users/taylorstephens/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection`
+**Worktree:** `~/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection`
 **Branch:** `feature/improved-chapter-detection`
 
 ---
@@ -83,7 +83,7 @@ modified: '2025-12-22'
 
 1. Navigate to worktree:
    ```bash
-   cd /Users/taylorstephens/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection
+   cd ~/_Projects/book-ingestion-python/.worktrees/improved-chapter-detection
    ```
 
 2. Activate virtual environment:
